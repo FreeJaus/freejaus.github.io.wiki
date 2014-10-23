@@ -56,6 +56,7 @@ Puesto que cubre las necesidades de la mayoría de proyectos contemplados, y tra
 * [Twitter](twitter.com/freejaus): cuenta de usuario
 * [Youtube](https://www.youtube.com/user/FreeJaus): cuenta de organización y canal
 * [Google+](https://plus.google.com/105506343670425158465): página de organización
+* [Vimeo](https://vimeo.com/FreeJaus): cuenta de usuario
 * [Ikasletxea](http://www.ehu.es/es/web/ikasletxea/freejaus): texto de presentación
 
 **ToDo**
