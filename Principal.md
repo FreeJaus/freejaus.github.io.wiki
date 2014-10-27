@@ -1,0 +1,12 @@
+### Página principal
+
+* Dominios: .com, .es, .eu, .info, .net, .org [1 año cyberneticos, pdte conf 225-54.35 antes 2014/11/15]
+* Alojamiento: cuenta gratuita en Hostinger (solo con .com) [inicialmente, pdte 175 antes 2014/11/15]
+* Cuentas de correo:
+  * sólo con .com [inicialmente, pdte añadir el resto]
+  * gmail: como almacen/backup
+* Aplicaciones/Servicios:
+  * Gestor de portal: wordpress [inicialmente, pdte ruby]
+  * Gestor de documentación: dokuwiki [inicialmente, pdte valorar integración]
+* Grupos de usuarios: -
+* BackUp: considerar la asignación de uno o varios equipos de respaldo que hagan copia ¿?semanal por ftp/ssh
