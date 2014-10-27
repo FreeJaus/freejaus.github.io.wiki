@@ -8,3 +8,18 @@
   * Gestor de documentación: dokuwiki [inicialmente, pdte valorar integración]
 * Grupos de usuarios: -
 * BackUp: considerar la asignación de uno o varios equipos de respaldo que hagan copia ¿?semanal por ftp/ssh
+
+## [ToDo] Landing page
+
+ * favicon.ico
+ * Formación|Investigación|Transferencia banners
+ * panel-header sizes (top and bottom margin/padding)
+ * Footer, aprovechar mejor el espacio
+ * Improve responsiveness
+ * Browser compatibility
+ * Standard tests
+ * Multilanguage (es +eu)
+   * Separate content and containers
+ * 'Alt' attribute in images
+ * Improve coding to removed repeated sentences with regular expression matching
+ * Añadir las explicaciones de CreativeCommons y MoveCommons con los "badges", de forma similar a como aparecen el guía en PDF. Animarlos para que no se muestren de entrada, mostrar todos lo badges al hacer click, e ir mostrando la descripción de cada uno conforme se va avanzando.
