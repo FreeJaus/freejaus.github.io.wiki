@@ -42,3 +42,5 @@ Listado de equivalencias (entre paréntesis las que no se muestran en la barra d
 
 3. [[http://forja.freejaus.com]]
 4. [[http://wiki.freejaus.com]]
+
+SEO en profundidad, aplicación de los contenidos del curso [Actívate!](http://www.google.es/landing/activate/)
