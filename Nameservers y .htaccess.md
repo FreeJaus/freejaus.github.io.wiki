@@ -31,4 +31,6 @@
 
 NOTA: La página funciona correctamente, habiendo indicado en la configuración de Wordpress que freejaus.com/news/ es el directorio de la instalación y news.freejaus.com el subdominio asociado. Sin embargo, al acceder a wp-admin o wp-loogin, la dirección pasa al formato de directorio, desapareciendo el dominio. No hay problema de usabilidad, pero no deja de ser curioso el cambio.
 
+NOTA: Tanto en el caso de la wiki como en wordpress los dominios funcionan, pero si se accede a través de freejaus.com/directorio no se reescribe el subdominio.
+
 favicon.ico
