@@ -12,8 +12,9 @@
 ## [ToDo] Landing page
 
  * favicon.ico
- * Formación|Investigación|Transferencia banners
- * panel-header sizes (top and bottom margin/padding)
+ * Formación|Investigación|Transferencia
+   * Banners
+   * panel-header sizes (top and bottom margin/padding)
  * Footer, aprovechar mejor el espacio
  * Improve responsiveness
  * Browser compatibility
@@ -21,7 +22,7 @@
  * Multilanguage (es +eu)
    * Separate content and containers
  * 'Alt' attribute in images
- * Improve coding to removed repeated sentences with regular expression matching
+ * Improve coding by removing repeated sentences with regular expression matching
  * Añadir las explicaciones de CreativeCommons y MoveCommons con los "badges", de forma similar a como aparecen el guía en PDF. Animarlos para que no se muestren de entrada, mostrar todos lo badges al hacer click, e ir mostrando la descripción de cada uno conforme se va avanzando.
 
 ## [ToDo] News
@@ -30,3 +31,10 @@
 * [[http://colorlib.com/sparkling/sample-page/]] [[http://colorlib.com/wp/support/sparkling/]] [[http://premium.wpmudev.org/blog/create-wordpress-child-theme/]]
 * Contribs to [[Sparkling FreeJaus version|https://github.com/FreeJaus/Sparkling]]
 * scrollTop()
+* **Plugin** WP Twitter
+  * Ajuste dinámico del ancho y alto (por defecto sólo acepta medidas en píxeles)
+  * Tipografía
+* **Plugin** My Calendar, integración en panel lateral: 
+  * Mostrarlo en el lateral cuando no se está mostrando en el centro, y viceversa (evitar mostrar dos calendarios en la misma página)
+  * Adaptar la página principal de las secciones Formación, Investigación y Transferencia para que muestren el calendario en primer lugar, ocupando la posición destinada al slider
+  * Reinterpretar el CSS para ajustarlo a la plantilla, alinear todos los elementos, colorearlos y evitar expansiones raras.
