@@ -29,3 +29,4 @@
 * [[https://eu.wordpress.org/]] [[http://colorlib.com/wp/how-to-translate-wordpress-theme/]]
 * [[http://colorlib.com/sparkling/sample-page/]] [[http://colorlib.com/wp/support/sparkling/]] [[http://premium.wpmudev.org/blog/create-wordpress-child-theme/]]
 * Contribs to [[Sparkling FreeJaus version|https://github.com/FreeJaus/Sparkling]]
+* scrollTop()
