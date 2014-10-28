@@ -16,15 +16,29 @@ NOTA: para facilitar la disposición de un diseño homogéneo en todos los espac
 Se incorporan subdominios y redirecciones en los diferentes espacios para contar con un conjunto de direcciones en un espacio común.
 
 Listado de equivalencias (entre paréntesis las que no se muestran en la barra de direcciones)
-* Implementadas
-  * [forja.freejaus.com](forja.freejaus.com) ([freejaus.github.io](freejaus.github.io))
+
+**Implementadas**
+  * http://forja.freejaus.com (http://freejaus.github.io)
     * Por extensión, funciona `forja.freejaus.com/proyecto`
-  * [wiki.freejaus.com](wiki.freejaus.com) ([freejaus.com/wiki](freejaus.com/wiki))
-* Pendientes
-  * github.freejaus.com -> [github.com/FreeJaus](github.com/FreeJaus)
+  * http://wiki.freejaus.com (http://freejaus.com/wiki)
+  * http://news.freejaus.com (http://freejaus.com/news)
+
+**Pendientes**
+  * github.freejaus.com -> (github.com/FreeJaus)
     * Por extensión, github.freejaus.com/proyecto
-  * events.freejaus.com
   * forms.freejaus.com
   * formacion.freejaus.com (freejaus.com/formacion)
   * investigacion.freejaus.com (freejaus.com/investigacion)
   * transferencia.freejaus.com (freejaus.com/transferencia)
+
+### Analítica
+
+**Implementadas**
+
+1. [[http://freejaus.com]]
+2. [[http://new.freejaus.com]]
+
+**Pendientes**
+
+3. [[http://forja.freejaus.com]]
+4. [[http://wiki.freejaus.com]]
