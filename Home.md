@@ -35,8 +35,8 @@ Listado de equivalencias (entre paréntesis las que no se muestran en la barra d
 
 **Implementadas**
 
-1. [[http://freejaus.com]]
-2. [[http://new.freejaus.com]]
+1. [[http://news.freejaus.com]]
+2. [[http://freejaus.com]]
 
 **Pendientes**
 
