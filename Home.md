@@ -15,11 +15,8 @@ La estructura se divide funcionalmente en:
 
 [[Más información|Forja]] sobre la forja y los proyectos alojados.
 
-* **[[Social|Social]]**: [[FreeJaus|http://freejaus.com]] tiene presencia en algunas de las redes sociales más utilizadas y las soluciones acordes a los valores del espacio.
-
 ***
-
-Entre las diferentes páginas que componen la red de [[FreeJaus|http://freejaus.com]] se incorporan subdominios y redirecciones para contar con un conjunto de direcciones en un espacio común. A continuación se expone el listado de equivalencias implementadas y aquellas previstas (entre paréntesis las que no se muestran en la barra de direcciones)
+Entre las diferentes páginas que componen la red de [[FreeJaus|http://freejaus.com]] se incorporan subdominios y redirecciones para contar con un conjunto de direcciones en un espacio común. A continuación se expone el listado de equivalencias implementadas y aquellas previstas (entre paréntesis las que no se muestran en la barra de direcciones):
 
 **Implementadas**
   * http://forja.freejaus.com (http://freejaus.github.io)
@@ -34,3 +31,12 @@ Entre las diferentes páginas que componen la red de [[FreeJaus|http://freejaus.
   * formacion.freejaus.com (freejaus.com/formacion)
   * investigacion.freejaus.com (freejaus.com/investigacion)
   * transferencia.freejaus.com (freejaus.com/transferencia)
+
+Es posible que los cambios realizados tarden en propagarse o que no funcionen en todas las condiciones. Mientras se soluciona la incidencia, puedes consultar [[aquí|Nameservers-y-.htaccess]] la última información sobre las configuraciones aplicadas.
+***
+Además de los dominios propios, [[FreeJaus|http://freejaus.com]] tiene presencia en algunas de las redes sociales más utilizadas y las soluciones acordes a los valores del espacio.
+* [Twitter](twitter.com/freejaus): cuenta de usuario
+* [Youtube](https://www.youtube.com/user/FreeJaus): cuenta de organización y canal
+* [Google+](https://plus.google.com/105506343670425158465): perfil de usuario y página de organización
+* [Vimeo](https://vimeo.com/FreeJaus): cuenta de usuario
+* [Ikasletxea](http://www.ehu.es/es/web/ikasletxea/freejaus): texto de presentación
