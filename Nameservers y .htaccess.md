@@ -1,11 +1,22 @@
-    # CNAMEs en el alojamiento
+### CNAMEs en el alojamiento
     www & freejaus.com
     forja & freejaus.github.io
 
-    # Fichero CNAME en git@freejaus.github.io
+### Fichero CNAME en git@freejaus.github.io
     forja.freejaus.com
 
-    # .htaccess en el subdirectorio de instalación de wordpress (/news) con un subdominio news.freejaus.com configurado en el alojamiento
+### .htaccess en la raíz
+    RewriteEngine on
+    RewriteRule ^(.*)$ /landing/$1 [L]
+
+### .htaccess en /landing
+    RewriteBase /
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)\.(gif|jpg|png|jpeg)$ /landing/img/$1.$2 [NC]
+
+### .htaccess en el subdirectorio de instalación de wordpress (/news) con un subdominio news.freejaus.com configurado en el alojamiento
     # BEGIN WordPress
     <IfModule mod_rewrite.c>
     # This configuration corresponds to non sub-domain setup
