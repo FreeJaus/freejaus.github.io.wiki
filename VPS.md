@@ -1,6 +1,5 @@
-* Dominios: .com, .es, .eu, .info, .net, .org [1 año cyberneticos, pdte conf 225-54.35 antes 2014/11/15]
-* Alojamiento:
-  * Cuenta en Hostinger (solo con .com) [inicialmente, pdte 175 antes 2014/11/15]
+* Dominios: .com, .es, .eu, .info, .net, .org [4 años cyberneticos]
+* Alojamiento: VPS [29 meses OVH]
 * Cuentas de correo:
   * sólo con .com [inicialmente, pdte añadir el resto]
   * gmail: como almacen/backup
