@@ -6,8 +6,14 @@ NOTA: mientras se pone a punto la estructura básica, se dispone de un curso en 
 
 La estructura se divide funcionalmente en:
 
-* **[[freejaus.com|http://freejaus.com]]**: acceso principal al espacio, donde se presenta muy brevemente el proyecto en una página única. Alojada en un VPS, está escrita en HTML + CSS + JS utilizando [[Bootstrap a través de CDN|http://www.bootstrapcdn.com/]] y la API de [[Google Fonts|https://www.google.com/fonts]], buscando un diseño responsive e interactivo.
-* **[[news.freejaus.com|http://news.freejaus.com]]**: acceso al resumen de versiones/noticias de todos los proyectos/eventos. Alojada también en un VPS, técnicamente la solución inicial consiste en una instalación de [[WordPress|https://wordpress.org/]] personalizada. Con el avance del [[GEA WebMod|http://forja.freejaus.com/gea-webmod/]] las aportaciones se irán incorporando hasta disponer de una solución a medida.
+_NOTA: El asterisco, '*', al final de los dominios indica que pueden utilizarse cualquiera de los disponibles (`.com`, `.es`, `.eu`, `.net`, `.info` o `.org`). Si se aplica a todos menos a uno, se especifica mediante !.
+
+* **[[freejaus.(*!.org)|http://freejaus.com]]**: acceso principal al espacio, donde se presenta muy brevemente el proyecto en una página única.
+* **[[news.freejaus.*|http://news.freejaus.com]]**: acceso al resumen de versiones/noticias de todos los proyectos/eventos.
+* **[[pad.freejaus.*|http://pad.freejaus.com]]**: editor colaborativo en tiempo real con resaltado de autor, chat y timeline donde se guardan las diferentes versiones del contenido. Enfocado a la realización de reuniones para la edición colaborativa de las actas, programas de actividades, discusión y reparto de tareas, etc.
+* **[[wiki.freejaus.*|http://wiki.freejaus.com]]**: wiki general del espacio, donde se recoge el contenido formateado en los pads de trabajo (con una granularidad mayor en cuanto al espacio de nombres y los permisos).
+* **[[freejaus.org|http://freejaus.org]]**: acceso principal a la estructura legal del espacio, donde se indican el conjunto de entidades que lo integran, la documentación relacionada (estatutos, convenios, memorias...) y formularios para realizar trámites. !Pendiente
+* **[[kude.freejaus.org|http://kude.freejaus.org]]**: herramienta de gestión ( **C** ustomer **R** elationship **M** anagement + **E** nterprise **R** esource **P** lanning) para el conjunto de entidades que forman el espacio.
 
 [[Más información|VPS]] sobre las páginas alojadas en el VPS.
 
@@ -16,23 +22,25 @@ La estructura se divide funcionalmente en:
 [[Más información|Forja]] sobre la forja y los proyectos alojados.
 
 ***
+
 Entre las diferentes páginas que componen la red de [[FreeJaus|http://freejaus.com]] se incorporan subdominios y redirecciones para contar con un conjunto de direcciones en un espacio común. A continuación se expone el listado de equivalencias implementadas y aquellas previstas (entre paréntesis las que no se muestran en la barra de direcciones):
 
 **Implementadas**
-  * http://forja.freejaus.com (http://freejaus.github.io)
-    * Por extensión, funciona `forja.freejaus.com/proyecto`
-  * http://wiki.freejaus.com (http://freejaus.com/wiki)
-  * http://news.freejaus.com (http://freejaus.com/news)
+  * [[forja.freejaus.*|http://forja.freejaus.net]] -[P]-> http://forja.freejaus.com (http://freejaus.github.io)
+    * Por extensión, funciona `forja.freejaus.*/proyecto`
+  * [[github.freejaus.*|http://github.freejaus.net]] ([[github.com/FreeJaus|http://github.com/Freejaus]])
+    * Por extensión, funciona `github.freejaus.*/proyecto`
+  * [[news.freejaus.*|http://news.freejaus.net]] ([[freejaus.*/news|http://freejaus.info/news]])
+  * [[wiki.freejaus.*|http://wiki.freejaus.net]] ([[freejaus.*/wiki|http://freejaus.info/wiki]])
+  * [[pad.freejaus.*|http://pad.freejaus.net]] ([[pad.freejaus.*:9001|http://pad.freejaus.info:9001]])
 
 **Previstas**
-  * github.freejaus.com -> (github.com/FreeJaus)
-    * Por extensión, github.freejaus.com/proyecto
-  * forms.freejaus.com
-  * formacion.freejaus.com (freejaus.com/formacion)
-  * investigacion.freejaus.com (freejaus.com/investigacion)
-  * transferencia.freejaus.com (freejaus.com/transferencia)
+  * forms.freejaus.(*!.org)
+  * forms.freejaus.org
+  * formacion.freejaus.com
+  * investigacion.freejaus.com
+  * transferencia.freejaus.com
 
-Es posible que los cambios realizados tarden en propagarse o que no funcionen en todas las condiciones. Mientras se soluciona la incidencia, puedes consultar [[aquí|Nameservers-y-.htaccess]] la última información sobre las configuraciones aplicadas.
 ***
 Además de los dominios propios, [[FreeJaus|http://freejaus.com]] tiene presencia en algunas de las redes sociales más utilizadas y las soluciones acordes a los valores del espacio.
 * [Twitter](twitter.com/freejaus): cuenta de usuario
