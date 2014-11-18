@@ -2,11 +2,11 @@
 
 Bienvenida al directorio de [[FreeJaus|http://freejaus.com]], nodo de la red donde se expone el conjunto de páginas que componen el proyecto, donde consultar qué dominios la forman, quiénes gestionan cada uno y cómo se relaciona el contenido de los mismos.
 
-NOTA: mientras se pone a punto la estructura básica, se dispone de un curso en [MoodleTIC](http://moodletic.ehu.es/moodle/course/view.php?id=2540) para coordinación con miembros que dispongan de LDAP de la [[UPV/EHU|http://www.ehu.es]].
+_NOTA: mientras se pone a punto la estructura básica, se dispone de un curso en [MoodleTIC](http://moodletic.ehu.es/moodle/course/view.php?id=2540) para coordinación con miembros que dispongan de LDAP de la [[UPV/EHU|http://www.ehu.es]]._
 
 La estructura se divide funcionalmente en:
 
-_NOTA: El asterisco, '*', al final de los dominios indica que pueden utilizarse cualquiera de los disponibles (`.com`, `.es`, `.eu`, `.net`, `.info` o `.org`). Si se aplica a todos menos a uno, se especifica mediante !.
+_NOTA: El asterisco, '*', al final de los dominios indica que pueden utilizarse cualquiera de los disponibles (`.com`, `.es`, `.eu`, `.net`, `.info` o `.org`). Si se aplica a todos menos a uno, se especifica mediante !._
 
 * **[[freejaus.(*!.org)|http://freejaus.com]]**: acceso principal al espacio, donde se presenta muy brevemente el proyecto en una página única.
 * **[[news.freejaus.*|http://news.freejaus.com]]**: acceso al resumen de versiones/noticias de todos los proyectos/eventos.
