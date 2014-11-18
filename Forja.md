@@ -7,16 +7,13 @@
 Puesto que cubre las necesidades de la mayoría de proyectos contemplados, y tratándose de una plataforma con gran incidencia en el movimiento denominado maker (acorde a la filosofía del espacio), se externaliza este servicio. Se ha creado la siguiente estructura:
 
 * Organización Open Source: [github.com/FreeJaus](https://github.com/FreeJaus/)
+  * (team) [Forkers](https://github.com/orgs/FreeJaus/teams/forkers): lectura permitida en todos los repositorios
   * (team) [Owners](https://github.com/orgs/FreeJaus/teams/owners): gestión
   * (repository) [FreeJaus.github.io](https://github.com/FreeJaus/freejaus.github.io): página central de la forja de FreeJaus
-  * [github.com/FreeJaus/GEA-RFuC](https://github.com/FreeJaus/gea-rfuc): forja del Grupo de Experimentación Autónoma RFuC
-    * (team) [gea-rfuc](https://github.com/orgs/FreeJaus/teams/gea-rfuc): colaboración
-    * (team) [gea-rfuc-din](https://github.com/orgs/FreeJaus/teams/gea-rfuc-din): dinamización
-    * (branch) [gh-pages](https://github.com/FreeJaus/gea-rfuc/tree/gh-pages): página web del GEA-RFuC: [FreeJaus.github.io/gea-rfuc](https://FreeJaus.github.io/gea-rfuc)
-  * [github.com/FreeJaus/GEA-WebMod](https://github.com/FreeJaus/gea-webmod): forja del Grupo de Experimentación Autónoma WebMod
-    * (team) [gea-webmod](https://github.com/orgs/FreeJaus/teams/gea-webmod): colaboración
-    * (team) [gea-webmod-din](https://github.com/orgs/FreeJaus/teams/gea-webmod-din): dinamización
-    * (branch) [gh-pages](https://github.com/FreeJaus/gea-webmod/tree/gh-pages): página web del GEA-RFuC: [FreeJaus.github.io/gea-webmod](https://FreeJaus.github.io/gea-webmod)
+  * `github.com/FreeJaus/GEA-X`: forja del Grupo de Experimentación Autónoma X
+    * (team) `gea-x-din`: dinamización
+    * (team) `gea-x`: colaboración [opcional]
+    * (branch) `gh-pages`: página web del GEA-X: `FreeJaus.github.io/gea-x`
 
 [[Más información|https://help.github.com/articles/permission-levels-for-an-organization-repository/]] sobre los diferentes niveles de permisos en la "organización".
 
