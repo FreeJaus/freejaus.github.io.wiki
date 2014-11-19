@@ -32,7 +32,7 @@ Entre las diferentes páginas que componen la red de [[FreeJaus|http://freejaus.
     * Por extensión, funciona `github.freejaus.*/proyecto`
   * [[news.freejaus.*|http://news.freejaus.net]] ([[freejaus.*/news|http://freejaus.info/news]])
   * [[wiki.freejaus.*|http://wiki.freejaus.net]] ([[freejaus.*/wiki|http://freejaus.info/wiki]])
-  * [[pad.freejaus.*|http://pad.freejaus.net]] ([[pad.freejaus.*:9001|http://pad.freejaus.info:9001]])
+  * [[pad.freejaus.*|http://pad.freejaus.net]] ([[pad.freejaus.*:48013|http://pad.freejaus.info:48013]])
 
 **Previstas**
   * forms.freejaus.(*!.org)
