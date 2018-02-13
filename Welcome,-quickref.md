@@ -23,30 +23,11 @@ Posibles proyectos para empezar/continuar/probar:
 - https://sites.google.com/site/geaarduino/: listado de TFGs ofrecido por Joseba hace un par de años.
 - [Persistence of vision](https://github.com/FreeJaus/ardupi/blob/master/_hugo/content/notebook/thing/pov.md)
 - [Radiocontrol (RC)](https://github.com/FreeJaus/ardupi/tree/master/_hugo/content/notebook/thing/rc)
-- [MiniDeskBot](https://github.com/FreeJaus/ardupi/blob/master/_hugo/content/notebook/tfg/minideskbot.md)
 - [freejaus.github.io/note](http://freejaus.github.io/note/) (las fuentes están en [github.com/FreeJaus/freejaus.github.io/tree/master/_hugo](https://github.com/FreeJaus/freejaus.github.io/tree/master/_hugo))
   - Redecentralize
-  - Libre DeskBot / Pick-and-place
-  - Distributed Manufacturing: maquetas didácticas impresas en 3D.
-    - Industria 4.0
-    - Domótica
-    - Aerogeneración
-    - Energía mareomotriz (tanque de olas)
-    - Tren de engranajes parametrizado (caja de cambios)
-    - Levitación magnética:
-      - http://www.rentec.in/mlkit.html
-      - http://www.arttec.net/Levitation/index.html
-      - [Diy ups levitación magnética equipo de enseñanza aprendizaje kit de suspensión suspensión magnética](https://es.aliexpress.com/store/product/DIY-UPS-magnetic-levitation-teaching-equipment-learning-kit-suspension-magnetic-suspension/815142_32812396107.html?ws_ab_test=searchweb0_0,searchweb201602_1_10065_10344_10068_10547_10342_10343_10340_10548_10341_10084_10083_10618_10307_10301_10303_10313_10059_5722311_10184_10534_100031_10103_441_10624_442_10623_10622_10621_10620_10142,searchweb201603_25,ppcSwitch_2&algo_expid=6ba68139-b875-437b-ae7b-95935b8af88d-4&algo_pvid=6ba68139-b875-437b-ae7b-95935b8af88d&priceBeautifyAB=0)
-    - Filament factory
-      - http://www.instructables.com/id/Build-your-own-3d-printing-filament-factory-Filame/
-      - Filafab
-        - http://d3dinnovations.com/filafab/
-      - Felfil
-        - https://www.kickstarter.com/projects/948513712/felfil-evo-a-filament-extruder-for-3d-printers-mad
-        - https://felfil.com/shop
-        - https://github.com/CollettivoCocomeri/Felfil-Evo
-    - Multi-filament printing
-      - https://www.mosaicmanufacturing.com/blogs/news/multi-material-printing-with-palette-plus
+  - Distributed Manufacturing:
+    - Maquetas didácticas DIY: Industria 4.0, Domótica, Aerogeneración, energía undimotriz/mareomotriz (tanque de olas), tren de engranajes parametrizado (caja de cambios), levitación magnética...
+    - Machines/bots: [MiniDeskBot](https://github.com/FreeJaus/ardupi/blob/master/_hugo/content/notebook/tfg/minideskbot.md), Libre DeskBot, pick-and-place, Libre ReflowBox, PCB factory, filament factory, multi-filament printing...
   - Driving Motors
     - Control/regulación: balancin, ballbeam, péndulo invertido...
     - BLDC (potencia)
@@ -54,11 +35,6 @@ Posibles proyectos para empezar/continuar/probar:
   - NFC/RFID
   - FJKB: Libre DIY Mechanical Keyboard
 - ECG, iotpower...
-- Soldadura de componentes SMD por reflow con un grill, una sonda y un arduino.
-  - https://www.youtube.com/watch?v=JA-vi2iQ5vA
-  - https://www.youtube.com/watch?v=rZyP5G4Wfm0
-  - https://github.com/kalanda/arduino-reflow-oven-controller
-  - https://github.com/0xPIT/reflowOvenController
 - Comunicación entre dos attiny mediante NRF24
   - Presentador para PC, emulando teclado y/o ratón. Mando a distancia, joystick para juegos...
   - RC (coche, avión, barco, dron...)
